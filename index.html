@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angle Relationships - Part 2 | Interactive Lesson</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Angle Relationships - Part 2</h1>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="progress-text" id="progressText">0%</span>
+            </div>
+        </div>
+
+        <!-- Phase Navigation -->
+        <div class="phase-nav">
+            <div class="phase-dot active" data-phase="1">1</div>
+            <div class="phase-dot" data-phase="2">2</div>
+            <div class="phase-dot" data-phase="3">3</div>
+            <div class="phase-dot" data-phase="4">4</div>
+            <div class="phase-dot" data-phase="5">5</div>
+        </div>
+
+        <!-- Phase 1: Introduction -->
+        <div class="content-card active" id="phase1">
+            <div class="card-header">
+                <div class="card-icon intro">
+                    <svg width="30" height="30" viewBox="0 0 30 30">
+                        <polygon points="15,3 27,27 3,27" fill="none" stroke="white" stroke-width="2"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="card-title">Welcome to Today's Lesson!</div>
+                    <div class="card-subtitle">7_math_2.15.2 - Angle Relationships - Part 2</div>
+                </div>
+            </div>
+
+            <div class="standards-box">
+                <h4>Florida Standards</h4>
+                <ul>
+                    <li><strong>MA.8.GR.1.4</strong> - Solve problems involving angle relationships</li>
+                    <li><strong>MA.K12.MTR.5.1</strong> - Use patterns and structure</li>
+                </ul>
+            </div>
+
+            <div class="recap-box">
+                <h4>Quick Recap from Part 1</h4>
+                <div class="recap-grid">
+                    <div class="recap-item">
+                        <span class="recap-label">Supplementary</span>
+                        <span class="recap-value">= 180</span>
+                    </div>
+                    <div class="recap-item">
+                        <span class="recap-label">Complementary</span>
+                        <span class="recap-value">= 90</span>
+                    </div>
+                    <div class="recap-item">
+                        <span class="recap-label">Vertical</span>
+                        <span class="recap-value">= Equal</span>
+                    </div>
+                    <div class="recap-item">
+                        <span class="recap-label">Adjacent</span>
+                        <span class="recap-value">Share a side</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="margin-bottom: 15px; color: #1a1a2e;">What You'll Learn Today:</h3>
+            <div class="objectives-grid">
+                <div class="objective-card obj1">
+                    <div class="objective-number">1</div>
+                    <div>Solve mathematical problems involving angle relationships</div>
+                </div>
+                <div class="objective-card obj2">
+                    <div class="objective-number">2</div>
+                    <div>Apply knowledge of supplementary, complementary, vertical, and adjacent angles</div>
+                </div>
+                <div class="objective-card obj3">
+                    <div class="objective-number">3</div>
+                    <div>Set up and solve equations to find unknown angle measures</div>
+                </div>
+                <div class="objective-card obj4">
+                    <div class="objective-number">4</div>
+                    <div>Apply angle relationships to geometric figures</div>
+                </div>
+            </div>
+
+            <div class="theorem-box">
+                <h3>New Concept: Triangle Angle Sum</h3>
+                <p class="theorem-text">
+                    The sum of all interior angles in a triangle is always <span class="highlight">180 degrees</span>.
+                </p>
+                <div class="triangle-visual">
+                    <svg viewBox="0 0 200 120" class="theorem-svg">
+                        <polygon points="100,10 20,110 180,110" fill="none" stroke="#f39c12" stroke-width="3"/>
+                        <text x="95" y="35" fill="#fff" font-size="14">A</text>
+                        <text x="35" y="100" fill="#fff" font-size="14">B</text>
+                        <text x="155" y="100" fill="#fff" font-size="14">C</text>
+                    </svg>
+                </div>
+                <p class="theorem-formula">A + B + C = 180</p>
+            </div>
+
+            <div class="nav-buttons">
+                <div></div>
+                <button class="nav-btn next" onclick="nextPhase()">
+                    Let's Learn! <span>-></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Phase 2: Video -->
+        <div class="content-card" id="phase2">
+            <div class="card-header">
+                <div class="card-icon video">🎬</div>
+                <div>
+                    <div class="card-title">Watch & Learn</div>
+                    <div class="card-subtitle">Solving Angle Problems with Equations</div>
+                </div>
+            </div>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/JPjQaELCdC0"
+                    title="Angle Relationships"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="key-takeaways">
+                <h4>Problem-Solving Strategies</h4>
+                <div class="takeaway-item strategy">
+                    <strong>Step 1:</strong> Identify the angle relationship (supplementary, complementary, vertical, or triangle)
+                </div>
+                <div class="takeaway-item strategy">
+                    <strong>Step 2:</strong> Write an equation using the relationship
+                </div>
+                <div class="takeaway-item strategy">
+                    <strong>Step 3:</strong> Solve the equation for the unknown variable
+                </div>
+                <div class="takeaway-item strategy">
+                    <strong>Step 4:</strong> Check your answer by substituting back
+                </div>
+            </div>
+
+            <div class="example-box">
+                <h4>Example Problem</h4>
+                <div class="example-content">
+                    <p><strong>Problem:</strong> Two supplementary angles are represented by (3x + 10) and (2x - 5). Find x.</p>
+                    <div class="example-solution">
+                        <p><strong>Solution:</strong></p>
+                        <p>Supplementary angles add to 180:</p>
+                        <p class="equation">(3x + 10) + (2x - 5) = 180</p>
+                        <p class="equation">5x + 5 = 180</p>
+                        <p class="equation">5x = 175</p>
+                        <p class="equation">x = 35</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="nav-btn prev" onclick="prevPhase()">
+                    <span><-</span> Back
+                </button>
+                <button class="nav-btn next" onclick="nextPhase()">
+                    Start Practice! <span>-></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Phase 3: Guided Practice -->
+        <div class="content-card" id="phase3">
+            <div class="card-header">
+                <div class="card-icon practice">✏️</div>
+                <div>
+                    <div class="card-title">Guided Practice</div>
+                    <div class="card-subtitle">Let's solve algebraic angle problems together!</div>
+                </div>
+            </div>
+
+            <!-- Exercise 1: Algebraic Supplementary -->
+            <div class="exercise-container" id="exercise1">
+                <div class="exercise-header">
+                    <span class="exercise-badge guided">Guided Exercise 1 of 4</span>
+                    <span class="exercise-type algebraic-badge">Algebraic Supplementary</span>
+                </div>
+
+                <div class="problem-box">
+                    <div class="problem-question">Two supplementary angles measure (2x + 15) and (3x - 10). Find x and both angle measures.</div>
+                    <div class="angle-visual">
+                        <svg viewBox="0 0 300 100" class="problem-svg">
+                            <line x1="20" y1="80" x2="280" y2="80" stroke="#333" stroke-width="3"/>
+                            <line x1="150" y1="80" x2="90" y2="20" stroke="#333" stroke-width="3"/>
+                            <text x="70" y="65" fill="#e74c3c" font-size="12" font-weight="bold">(2x+15)</text>
+                            <text x="170" y="65" fill="#3498db" font-size="12" font-weight="bold">(3x-10)</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="steps-container">
+                    <div class="step visible active" id="ex1-step1">
+                        <div class="step-header">
+                            <div class="step-number">1</div>
+                            <div class="step-title">Write the equation</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                Supplementary angles add up to <span class="math">180</span>.
+                            </div>
+                            <div class="equation-display">(2x + 15) + (3x - 10) = 180</div>
+                            <p style="color: #666; margin: 15px 0;">Combine like terms: 2x + 3x = ? and 15 + (-10) = ?</p>
+                            <div class="input-group">
+                                <label>Simplified: </label>
+                                <input type="number" id="ex1-coef" placeholder="?" style="width: 60px;">
+                                <span>x + </span>
+                                <input type="number" id="ex1-const" placeholder="?" style="width: 60px;">
+                                <span> = 180</span>
+                                <button class="check-btn" onclick="checkStep1Ex1()">Check</button>
+                                <span class="result-badge" id="ex1-result1"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex1-step2">
+                        <div class="step-header">
+                            <div class="step-number">2</div>
+                            <div class="step-title">Solve for x</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="equation-display">5x + 5 = 180</div>
+                            <div class="step-explanation">
+                                Subtract 5 from both sides, then divide by 5.
+                            </div>
+                            <div class="input-group">
+                                <label>x = </label>
+                                <input type="number" id="ex1-x" placeholder="?">
+                                <button class="check-btn" onclick="checkStep2Ex1()">Check</button>
+                                <span class="result-badge" id="ex1-result2"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex1-step3">
+                        <div class="step-header">
+                            <div class="step-number">3</div>
+                            <div class="step-title">Find both angle measures</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                Substitute x = 35 into each expression:<br>
+                                Angle 1: 2(35) + 15 = ?<br>
+                                Angle 2: 3(35) - 10 = ?
+                            </div>
+                            <div class="input-group" style="margin-bottom: 10px;">
+                                <label>Angle 1 = </label>
+                                <input type="number" id="ex1-angle1" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                            </div>
+                            <div class="input-group">
+                                <label>Angle 2 = </label>
+                                <input type="number" id="ex1-angle2" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                                <button class="check-btn" onclick="checkStep3Ex1()">Check</button>
+                                <span class="result-badge" id="ex1-result3"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex1-step4">
+                        <div class="step-header">
+                            <div class="step-number">4</div>
+                            <div class="step-title">Verify</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="feedback show correct">
+                                <div class="feedback-icon">🎉</div>
+                                <strong>Excellent!</strong><br>
+                                x = 35, Angle 1 = 85, Angle 2 = 95<br>
+                                <em>Check: 85 + 95 = 180 ✓</em>
+                            </div>
+                            <button class="check-btn" style="margin-top: 15px;" onclick="completeExercise(1)">Continue -></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exercise 2: Algebraic Complementary -->
+            <div class="exercise-container" id="exercise2" style="display: none;">
+                <div class="exercise-header">
+                    <span class="exercise-badge guided">Guided Exercise 2 of 4</span>
+                    <span class="exercise-type complementary-badge">Algebraic Complementary</span>
+                </div>
+
+                <div class="problem-box">
+                    <div class="problem-question">Two complementary angles measure (x + 14) and (2x - 5). Find x and both angle measures.</div>
+                    <div class="angle-visual">
+                        <svg viewBox="0 0 300 150" class="problem-svg">
+                            <line x1="50" y1="120" x2="250" y2="120" stroke="#333" stroke-width="3"/>
+                            <line x1="50" y1="120" x2="50" y2="20" stroke="#333" stroke-width="3"/>
+                            <line x1="50" y1="120" x2="180" y2="40" stroke="#333" stroke-width="3"/>
+                            <rect x="50" y="100" width="20" height="20" fill="none" stroke="#333" stroke-width="2"/>
+                            <text x="85" y="100" fill="#27ae60" font-size="11" font-weight="bold">(x+14)</text>
+                            <text x="60" y="70" fill="#3498db" font-size="11" font-weight="bold">(2x-5)</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="steps-container">
+                    <div class="step visible active" id="ex2-step1">
+                        <div class="step-header">
+                            <div class="step-number">1</div>
+                            <div class="step-title">Write and simplify the equation</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                Complementary angles add up to <span class="math">90</span>.
+                            </div>
+                            <div class="equation-display">(x + 14) + (2x - 5) = 90</div>
+                            <p style="color: #666; margin: 15px 0;">Combine like terms:</p>
+                            <div class="input-group">
+                                <input type="number" id="ex2-coef" placeholder="?" style="width: 60px;">
+                                <span>x + </span>
+                                <input type="number" id="ex2-const" placeholder="?" style="width: 60px;">
+                                <span> = 90</span>
+                                <button class="check-btn" onclick="checkStep1Ex2()">Check</button>
+                                <span class="result-badge" id="ex2-result1"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex2-step2">
+                        <div class="step-header">
+                            <div class="step-number">2</div>
+                            <div class="step-title">Solve for x</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="equation-display">3x + 9 = 90</div>
+                            <div class="input-group">
+                                <label>x = </label>
+                                <input type="number" id="ex2-x" placeholder="?">
+                                <button class="check-btn" onclick="checkStep2Ex2()">Check</button>
+                                <span class="result-badge" id="ex2-result2"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex2-step3">
+                        <div class="step-header">
+                            <div class="step-number">3</div>
+                            <div class="step-title">Find both angle measures</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                Substitute x = 27:<br>
+                                Angle 1: (27) + 14 = ?<br>
+                                Angle 2: 2(27) - 5 = ?
+                            </div>
+                            <div class="input-group" style="margin-bottom: 10px;">
+                                <label>Angle 1 = </label>
+                                <input type="number" id="ex2-angle1" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                            </div>
+                            <div class="input-group">
+                                <label>Angle 2 = </label>
+                                <input type="number" id="ex2-angle2" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                                <button class="check-btn" onclick="checkStep3Ex2()">Check</button>
+                                <span class="result-badge" id="ex2-result3"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex2-step4">
+                        <div class="step-header">
+                            <div class="step-number">4</div>
+                            <div class="step-title">Verify</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="feedback show correct">
+                                <div class="feedback-icon">🎉</div>
+                                <strong>Great job!</strong><br>
+                                x = 27, Angle 1 = 41, Angle 2 = 49<br>
+                                <em>Check: 41 + 49 = 90 ✓</em>
+                            </div>
+                            <button class="check-btn" style="margin-top: 15px;" onclick="completeExercise(2)">Continue -></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exercise 3: Triangle Angles -->
+            <div class="exercise-container" id="exercise3" style="display: none;">
+                <div class="exercise-header">
+                    <span class="exercise-badge guided">Guided Exercise 3 of 4</span>
+                    <span class="exercise-type triangle-badge">Triangle Angles</span>
+                </div>
+
+                <div class="problem-box">
+                    <div class="problem-question">A triangle has angles measuring x, (x + 20), and (2x - 8). Find all three angles.</div>
+                    <div class="angle-visual">
+                        <svg viewBox="0 0 300 150" class="problem-svg">
+                            <polygon points="150,20 50,130 250,130" fill="none" stroke="#333" stroke-width="3"/>
+                            <text x="140" y="45" fill="#9b59b6" font-size="12" font-weight="bold">x</text>
+                            <text x="55" y="115" fill="#e74c3c" font-size="11" font-weight="bold">(x+20)</text>
+                            <text x="200" y="115" fill="#3498db" font-size="11" font-weight="bold">(2x-8)</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="steps-container">
+                    <div class="step visible active" id="ex3-step1">
+                        <div class="step-header">
+                            <div class="step-number">1</div>
+                            <div class="step-title">Write the equation</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                All angles in a triangle add up to <span class="math">180</span>.
+                            </div>
+                            <div class="equation-display">x + (x + 20) + (2x - 8) = 180</div>
+                            <p style="color: #666; margin: 15px 0;">Combine like terms:</p>
+                            <div class="input-group">
+                                <input type="number" id="ex3-coef" placeholder="?" style="width: 60px;">
+                                <span>x + </span>
+                                <input type="number" id="ex3-const" placeholder="?" style="width: 60px;">
+                                <span> = 180</span>
+                                <button class="check-btn" onclick="checkStep1Ex3()">Check</button>
+                                <span class="result-badge" id="ex3-result1"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex3-step2">
+                        <div class="step-header">
+                            <div class="step-number">2</div>
+                            <div class="step-title">Solve for x</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="equation-display">4x + 12 = 180</div>
+                            <div class="input-group">
+                                <label>x = </label>
+                                <input type="number" id="ex3-x" placeholder="?">
+                                <button class="check-btn" onclick="checkStep2Ex3()">Check</button>
+                                <span class="result-badge" id="ex3-result2"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex3-step3">
+                        <div class="step-header">
+                            <div class="step-number">3</div>
+                            <div class="step-title">Find all three angles</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                Substitute x = 42:
+                            </div>
+                            <div class="input-group" style="margin-bottom: 10px;">
+                                <label>Angle 1 (x) = </label>
+                                <input type="number" id="ex3-angle1" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                            </div>
+                            <div class="input-group" style="margin-bottom: 10px;">
+                                <label>Angle 2 (x+20) = </label>
+                                <input type="number" id="ex3-angle2" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                            </div>
+                            <div class="input-group">
+                                <label>Angle 3 (2x-8) = </label>
+                                <input type="number" id="ex3-angle3" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                                <button class="check-btn" onclick="checkStep3Ex3()">Check</button>
+                                <span class="result-badge" id="ex3-result3"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex3-step4">
+                        <div class="step-header">
+                            <div class="step-number">4</div>
+                            <div class="step-title">Verify</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="feedback show correct">
+                                <div class="feedback-icon">🎉</div>
+                                <strong>Excellent!</strong><br>
+                                x = 42: Angles are 42, 62, and 76<br>
+                                <em>Check: 42 + 62 + 76 = 180 ✓</em>
+                            </div>
+                            <button class="check-btn" style="margin-top: 15px;" onclick="completeExercise(3)">Continue -></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exercise 4: Vertical Angles with Algebra -->
+            <div class="exercise-container" id="exercise4" style="display: none;">
+                <div class="exercise-header">
+                    <span class="exercise-badge guided">Guided Exercise 4 of 4</span>
+                    <span class="exercise-type vertical-badge">Algebraic Vertical Angles</span>
+                </div>
+
+                <div class="problem-box">
+                    <div class="problem-question">Two vertical angles measure (4x - 20) and (2x + 10). Find x and the angle measures.</div>
+                    <div class="angle-visual">
+                        <svg viewBox="0 0 300 150" class="problem-svg">
+                            <line x1="30" y1="30" x2="270" y2="120" stroke="#333" stroke-width="3"/>
+                            <line x1="30" y1="120" x2="270" y2="30" stroke="#333" stroke-width="3"/>
+                            <text x="60" y="75" fill="#9b59b6" font-size="11" font-weight="bold">(4x-20)</text>
+                            <text x="190" y="75" fill="#9b59b6" font-size="11" font-weight="bold">(2x+10)</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="steps-container">
+                    <div class="step visible active" id="ex4-step1">
+                        <div class="step-header">
+                            <div class="step-number">1</div>
+                            <div class="step-title">Write the equation</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                Vertical angles are <span class="math">EQUAL</span>!
+                            </div>
+                            <div class="equation-display">(4x - 20) = (2x + 10)</div>
+                            <p style="color: #666; margin: 15px 0;">Subtract 2x from both sides. What do you get?</p>
+                            <div class="input-group">
+                                <input type="number" id="ex4-coef" placeholder="?" style="width: 60px;">
+                                <span>x - 20 = 10</span>
+                                <button class="check-btn" onclick="checkStep1Ex4()">Check</button>
+                                <span class="result-badge" id="ex4-result1"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex4-step2">
+                        <div class="step-header">
+                            <div class="step-number">2</div>
+                            <div class="step-title">Solve for x</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="equation-display">2x - 20 = 10</div>
+                            <div class="step-explanation">Add 20 to both sides, then divide by 2.</div>
+                            <div class="input-group">
+                                <label>x = </label>
+                                <input type="number" id="ex4-x" placeholder="?">
+                                <button class="check-btn" onclick="checkStep2Ex4()">Check</button>
+                                <span class="result-badge" id="ex4-result2"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex4-step3">
+                        <div class="step-header">
+                            <div class="step-number">3</div>
+                            <div class="step-title">Find the angle measure</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-explanation">
+                                Substitute x = 15 into either expression:<br>
+                                4(15) - 20 = ? OR 2(15) + 10 = ?
+                            </div>
+                            <div class="input-group">
+                                <label>Each vertical angle = </label>
+                                <input type="number" id="ex4-angle" placeholder="?">
+                                <span class="degree-symbol">degrees</span>
+                                <button class="check-btn" onclick="checkStep3Ex4()">Check</button>
+                                <span class="result-badge" id="ex4-result3"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step" id="ex4-step4">
+                        <div class="step-header">
+                            <div class="step-number">4</div>
+                            <div class="step-title">Verify</div>
+                        </div>
+                        <div class="step-content">
+                            <div class="feedback show correct">
+                                <div class="feedback-icon">🎉</div>
+                                <strong>Perfect!</strong><br>
+                                x = 15, Both vertical angles = 40<br>
+                                <em>Check: 4(15)-20 = 40 and 2(15)+10 = 40 ✓</em>
+                            </div>
+                            <button class="check-btn" style="margin-top: 15px;" onclick="completeExercise(4)">Continue -></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="nav-btn prev" onclick="prevPhase()">
+                    <span><-</span> Back
+                </button>
+                <button class="nav-btn next" onclick="nextPhase()" id="phase3Next" disabled>
+                    Independent Practice <span>-></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Phase 4: Independent Practice -->
+        <div class="content-card" id="phase4">
+            <div class="card-header">
+                <div class="card-icon practice">🎯</div>
+                <div>
+                    <div class="card-title">Independent Practice</div>
+                    <div class="card-subtitle">Solve these algebraic angle problems!</div>
+                </div>
+            </div>
+
+            <div class="theorem-box" style="margin-top: 0; margin-bottom: 30px;">
+                <h3>Quick Reference</h3>
+                <p class="theorem-text">
+                    <span class="highlight">Supplementary:</span> = 180 |
+                    <span class="highlight">Complementary:</span> = 90 |
+                    <span class="highlight">Vertical:</span> Equal |
+                    <span class="highlight">Triangle:</span> = 180
+                </p>
+            </div>
+
+            <div class="exercise-container">
+                <div class="exercise-header">
+                    <span class="exercise-badge independent">10 Problems</span>
+                    <button class="print-worksheet-btn" onclick="printWorksheet()">Print Worksheet</button>
+                    <span style="color: #666;">Score: <span id="independentScore">0</span>/10</span>
+                </div>
+
+                <!-- Problem 1 -->
+                <div class="quick-check" id="ind1">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>1.</strong> Supplementary: (x + 30) + (2x) = 180. Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind1-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(1)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind1-result"></div>
+                </div>
+
+                <!-- Problem 2 -->
+                <div class="quick-check" id="ind2">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>2.</strong> Complementary: (x - 10) + (x + 20) = 90. Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind2-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(2)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind2-result"></div>
+                </div>
+
+                <!-- Problem 3 -->
+                <div class="quick-check" id="ind3">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>3.</strong> Vertical angles: (3x + 5) = (5x - 15). Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind3-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(3)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind3-result"></div>
+                </div>
+
+                <!-- Problem 4 -->
+                <div class="quick-check" id="ind4">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>4.</strong> Triangle: x + x + (x + 30) = 180. Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind4-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(4)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind4-result"></div>
+                </div>
+
+                <!-- Problem 5 -->
+                <div class="quick-check" id="ind5">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>5.</strong> Supplementary: (4x - 12) + (2x + 30) = 180. Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind5-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(5)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind5-result"></div>
+                </div>
+
+                <!-- Problem 6 -->
+                <div class="quick-check" id="ind6">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>6.</strong> Complementary: (2x + 5) + (3x) = 90. Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind6-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(6)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind6-result"></div>
+                </div>
+
+                <!-- Problem 7 -->
+                <div class="quick-check" id="ind7">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>7.</strong> Vertical: (6x - 8) = (4x + 12). Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind7-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(7)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind7-result"></div>
+                </div>
+
+                <!-- Problem 8 -->
+                <div class="quick-check" id="ind8">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>8.</strong> Triangle: (2x) + (3x) + (4x) = 180. Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind8-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(8)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind8-result"></div>
+                </div>
+
+                <!-- Problem 9 -->
+                <div class="quick-check" id="ind9">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>9.</strong> Supplementary: (5x + 10) + (3x + 2) = 180. Find x.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>x = </span>
+                        <input type="number" id="ind9-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(9)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind9-result"></div>
+                </div>
+
+                <!-- Problem 10 -->
+                <div class="quick-check" id="ind10">
+                    <div class="quick-question">
+                        <div class="problem-text"><strong>10.</strong> If x = 25, what is (2x + 15) + (3x - 10)? Verify it equals 180.</div>
+                    </div>
+                    <div class="quick-input">
+                        <span>Sum = </span>
+                        <input type="number" id="ind10-input" placeholder="?">
+                        <button class="submit-btn" onclick="checkIndependent(10)">Submit</button>
+                    </div>
+                    <div class="quick-result" id="ind10-result"></div>
+                </div>
+
+                <div class="score-display" id="finalScore" style="display: none;">
+                    <h3>Section Complete!</h3>
+                    <div class="score-number" id="finalScoreNumber">0/10</div>
+                    <div class="score-text">Independent Practice Score</div>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="nav-btn prev" onclick="prevPhase()">
+                    <span><-</span> Back
+                </button>
+                <button class="nav-btn next" onclick="nextPhase()" id="phase4Next" disabled>
+                    View Results <span>-></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Phase 5: Results -->
+        <div class="content-card" id="phase5">
+            <div class="completion-screen">
+                <div class="completion-icon">🏆</div>
+                <div class="completion-title">Lesson Complete!</div>
+                <div class="completion-message">
+                    You've mastered solving algebraic angle problems!
+                </div>
+
+                <div class="theorem-box" style="text-align: left;">
+                    <h3 style="text-align: center;">What You Learned</h3>
+                    <p class="theorem-text">
+                        <span class="highlight">✓</span> Set up equations using angle relationships<br><br>
+                        <span class="highlight">✓</span> Solve algebraic expressions for unknown angles<br><br>
+                        <span class="highlight">✓</span> Apply triangle angle sum theorem<br><br>
+                        <span class="highlight">✓</span> Verify solutions by substituting back
+                    </p>
+                </div>
+
+                <div class="score-display">
+                    <h3>Your Final Score</h3>
+                    <div class="score-number" id="overallScore">0/14</div>
+                    <div class="score-text">Total Points (4 Guided + 10 Independent)</div>
+                </div>
+
+                <div class="button-group">
+                    <button class="print-btn" onclick="printResults()">Print Results</button>
+                    <button class="restart-btn" onclick="restartLesson()">Restart Lesson</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Print Summary -->
+        <div class="print-summary">
+            <h1>Angle Relationships - Part 2 | Results</h1>
+            <p class="lesson-code">Lesson Code: 7_math_2.15.2</p>
+            <div class="student-info">
+                <span>Name: <span class="line"></span></span>
+                <span>Date: <span class="line"></span></span>
+                <span>Period: <span class="line"></span></span>
+            </div>
+
+            <div class="standards-print">
+                <h3>Florida Standards Addressed</h3>
+                <p><strong>MA.8.GR.1.4</strong> - Solve problems involving angle relationships</p>
+                <p><strong>MA.K12.MTR.5.1</strong> - Use patterns and structure</p>
+            </div>
+
+            <div class="results-section">
+                <h3>Guided Practice (4/4 Completed)</h3>
+                <div class="result-item correct">
+                    <span>1. Algebraic Supplementary: (2x+15)+(3x-10)=180</span>
+                    <span>x=35, Angles: 85, 95 ✓</span>
+                </div>
+                <div class="result-item correct">
+                    <span>2. Algebraic Complementary: (x+14)+(2x-5)=90</span>
+                    <span>x=27, Angles: 41, 49 ✓</span>
+                </div>
+                <div class="result-item correct">
+                    <span>3. Triangle: x+(x+20)+(2x-8)=180</span>
+                    <span>x=42, Angles: 42, 62, 76 ✓</span>
+                </div>
+                <div class="result-item correct">
+                    <span>4. Vertical: (4x-20)=(2x+10)</span>
+                    <span>x=15, Angle=40 ✓</span>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <h3>Independent Practice</h3>
+                <div id="printIndependentResults"></div>
+            </div>
+
+            <div class="final-score-print">
+                <h2>Final Score</h2>
+                <div class="big-score" id="printFinalScore">0/14</div>
+                <div class="percentage" id="printPercentage">0%</div>
+            </div>
+
+            <div class="formula-reminder">
+                <h3>Problem-Solving Steps:</h3>
+                <p>
+                    1. Identify the angle relationship<br>
+                    2. Write the equation<br>
+                    3. Combine like terms and solve for x<br>
+                    4. Substitute to find angle measures<br>
+                    5. Check your answer
+                </p>
+            </div>
+        </div>
+
+        <!-- Printable Worksheet -->
+        <div class="print-worksheet" id="printWorksheet">
+            <h1>Angle Relationships Part 2 - Practice Worksheet</h1>
+            <p class="worksheet-standard">Florida Standards: MA.8.GR.1.4, MA.K12.MTR.5.1</p>
+            <p class="worksheet-code">Lesson: 7_math_2.15.2 - Angle Relationships - Part 2</p>
+
+            <div class="worksheet-info">
+                <span>Name: ________________________________</span>
+                <span>Date: ________________</span>
+                <span>Period: _______</span>
+            </div>
+
+            <div class="worksheet-instructions">
+                <strong>Directions:</strong> Set up and solve each equation. Show all work.
+                <br><br>
+                <strong>Remember:</strong> Supplementary = 180 | Complementary = 90 | Vertical = Equal | Triangle = 180
+            </div>
+
+            <div class="worksheet-problems">
+                <div class="worksheet-problem">
+                    <div class="problem-number">1.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Supplementary: (x + 30) + (2x) = 180</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">2.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Complementary: (x - 10) + (x + 20) = 90</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">3.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Vertical: (3x + 5) = (5x - 15)</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">4.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Triangle: x + x + (x + 30) = 180</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">5.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Supplementary: (4x - 12) + (2x + 30) = 180</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">6.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Complementary: (2x + 5) + (3x) = 90</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">7.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Vertical: (6x - 8) = (4x + 12)</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">8.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Triangle: (2x) + (3x) + (4x) = 180</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">9.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">Supplementary: (5x + 10) + (3x + 2) = 180</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">x = __________</div>
+                    </div>
+                </div>
+
+                <div class="worksheet-problem">
+                    <div class="problem-number">10.</div>
+                    <div class="problem-content">
+                        <div class="problem-equation">If x = 25, find (2x + 15) + (3x - 10)</div>
+                        <div class="work-space">Work:</div>
+                        <div class="answer-line">Sum = __________</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="worksheet-reference">
+                <strong>Steps:</strong> 1) Identify relationship 2) Write equation 3) Combine like terms 4) Solve for x 5) Check answer
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
